@@ -1,3 +1,16 @@
+### Flash-attention
+
+```bash
+conda create -n env_name python=3.11 -y
+conda activate env_name
+
+# module load gcc-14.2.2
+conda install nvidia/label/cuda-12.9.1::cuda-toolkit
+pip install torch==2.6.0 torchvision torchaudio
+pip install ninja packaging
+MAX_JOBS=4 pip install flash-attn --no-build-isolation --no-cache-dir
+```
+
 ### Mamba-ssm
 
 ```bash

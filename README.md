@@ -31,6 +31,10 @@ and machine learning.
 - Stay tuned! Something exciting is going online soon!
 
 ### 🧰 I'm actively maintaining several packages related to my past / recent projects
+- [Heimdall](https://github.com/ma-compbio-lab/Heimdall)
+  [[paper](https://www.biorxiv.org/content/10.1101/2025.11.09.687403v2.abstract)]:
+  a comprehensive Python toolkit implementing and benchmarking
+  (cell, gene, transcriptomics) tokenizers for single-cell foundation models.
 - [obnb](https://github.com/krishnanlab/obnb)
   [[paper](https://proceedings.mlr.press/v240/liu24a.html)]:
   a Python toolkit for setting up benchmarking datasets using publicly

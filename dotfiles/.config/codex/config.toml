@@ -1,0 +1,20 @@
+model = "gpt-5.4"
+
+[notice.model_migrations]
+"gpt-5.3-codex" = "gpt-5.4"
+
+[plugins."github@openai-curated"]
+enabled = true
+
+[plugins."hugging-face@openai-curated"]
+enabled = true
+
+[tui]
+status_line = ["model-with-reasoning", "current-dir", "five-hour-limit", "weekly-limit", "used-tokens", "total-input-tokens", "total-output-tokens", "session-id"]
+
+[tui.model_availability_nux]
+"gpt-5.5" = 4
+
+[marketplaces.karpathy-skills]
+source_type = "git"
+source = "https://github.com/forrestchang/andrej-karpathy-skills.git"

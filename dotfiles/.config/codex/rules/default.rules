@@ -1,0 +1,4 @@
+prefix_rule(pattern=["watch", "-n", "5"], decision="allow")
+prefix_rule(pattern=["python", "-c", "import gtfparse; df=gtfparse.read_gtf('gencode.v49.annotation.small.gtf'); print(df.columns); print(df.shape); print(df.head(2))"], decision="allow")
+prefix_rule(pattern=["python", "-c", "import polars_bio as pb; df=pb.read_gtf('gencode.v49.annotation.small.gtf'); print(df.columns); print(df.shape); print(df.head(2))"], decision="allow")
+prefix_rule(pattern=["python", "-c", "import polars_bio as pb; attrs=['gene_id','gene_type','gene_name','level','tag','transcript_id','transcript_type','transcript_name','exon_number','exon_id','transcript_support_level','havana_transcript','hgnc_id','havana_gene','ont','protein_id','ccdsid']; df=pb.read_gtf('gencode.v49.annotation.small.gtf', attr_fields=attrs); print(df.columns); print(df.shape); print(df.head(2))"], decision="allow")

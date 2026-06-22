@@ -229,3 +229,12 @@ vim.lsp.config(
         }
     }
 )
+vim.lsp.config(
+    'pyre',
+    {
+        -- Only start pyre when .pyre_configuration exists; without it pyre crashes.
+        root_dir = function(fname)
+            return vim.fs.root(fname, '.pyre_configuration')
+        end,
+    }
+)

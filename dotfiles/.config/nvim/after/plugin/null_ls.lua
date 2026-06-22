@@ -18,7 +18,3 @@ null_ls.setup({
         null_ls.builtins.diagnostics.actionlint,
     },
 })
-
-require("mason-null-ls").setup({ automatic_setup = true })
-
-null_ls.setup()
